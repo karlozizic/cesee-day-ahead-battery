@@ -1,0 +1,8 @@
+pandas>=3.0
+numpy>=2.5
+scipy>=1.18
+matplotlib>=3.11
+openpyxl>=3.1
+requests>=2.34
+notebook>=7.6
+pytest>=9.1
